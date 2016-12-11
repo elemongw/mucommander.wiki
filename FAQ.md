@@ -66,14 +66,6 @@ Unfortunately, you can't yet.
 
 This is our most requested feature and we're well aware that it's a critical one. We have plans for it, and will definitely implement it. It will however require some heavy coding to ensure thread safety (basically, preventing evil things from happening when you have more than one copy going one), and we want to be as sure as possible that it's safe before rolling the feature out.
 
-#### How can I create tabs?
-
-You currently can't.
-
-This is another important and often requested feature, and we do plan on implementing it. There are a few stumbling blocks, though, one of the most important ones being muCommander's support for older Java versions: tabs are awkward to use before Java 1.5, and we'd almost have to write two different tab implementations.
-
-This feature will definitely be implemented, but we're considering waiting until muCommander drops support for Java 1.4.
-
 #### Nothing happens when I double-click on a file, why?
 
 That's a problem we've encountered a few times when running muCommander on Linux. You can find detailed information in ticket #48, but if you just need a quick fix:
