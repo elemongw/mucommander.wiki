@@ -2,7 +2,7 @@ Welcome to the muCommander Support & Development wiki!
 
 This site is central to the muCommander community and is intended for users and contributors alike. Here, you can learn more about muCommander and the plans we have for the future.
 
-If you're looking to download muCommander, head over to the [main site](www.mucommander.com).
+If you're looking to download muCommander, head over to the [main site](http://www.mucommander.com).
 
 ## Users
 
