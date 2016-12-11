@@ -1,4 +1,3 @@
-#  Donate to muCommander
 If muCommander is useful to you, please consider making a donation, even a small one! This application is free and intends to remain so, please support it if you can.
 
 Click on the following button to donate, this will take you to Flattr:  
