@@ -19,7 +19,7 @@ If you'd like to contribute to the project, there are many ways you can help!
 
 * You can [report](https://github.com/mucommander/mucommander/issues) bugs, suggest new features or improvements.
 * Are you a Java developer? See the Developer's Quickstart Guide for an introduction to the development process.   The [Developer Resources](https://github.com/mucommander/mucommander/wiki/Developer-Resources) page also contains a list of resources that may be of interest to developers.
-* Do you happen to speak a language that muCommander is not available in yet, or not fully translated? See Translation HowTo and Translations.
+* Do you happen to speak a language that muCommander is not available in yet, or not fully translated? See [Translation](https://github.com/mucommander/mucommander/wiki/Translation).
 * Do you write English fluently and feel like documenting the application? See the Documentation HowTo?.
 * Are you a graphic designer? You can contribute some artwork.
 * You can also support muCommander and all the hard work put into it by [donating](https://github.com/mucommander/mucommander/wiki/Donate) to the project.
