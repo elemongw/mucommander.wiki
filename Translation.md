@@ -3,7 +3,7 @@ American & British English, French, German, Spanish, Czech, Simplified & Traditi
 
 If you wish to add your language to this list or to improve an existing translation, it is greatly welcome!  
 
-# General instructions
+# General
 The translations of muCommander are stored in properties files that are encoded in the UTF-8 character encoding [1]. You can find these files at the code repository in the [src/main/resources](https://github.com/mucommander/mucommander/tree/master/src/main/resources) folder. There are two source files:
 * languages.properties: this file contains the list of supported languages, with their localized names.
 * dictionary.properties: this file contains the list of entries that need to be translated with their English translation.
