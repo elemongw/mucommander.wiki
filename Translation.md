@@ -13,7 +13,7 @@ As from version 0.9.2 the translation is done using [Zanata](http://zanata.org/)
 # Language maintainer
 Every modification of a translation needs to be approved by a maintainer of the language. The language maintainers are defined in the Zanata.  
 
-Initially, all the languages are maintained by Arik. However, each language is supposed to be maintained by one or more maintainers that speak the language. If you wish to maintain a language, please file an [issue](https://github.com/mucommander/mucommander/issues) or contact a project maintainer.  
+Initially, all the languages are maintained by [Arik](https://github.com/ahadas). However, each language is supposed to be maintained by one or more maintainers that speak the language. If you wish to maintain a language, please file an [issue](https://github.com/mucommander/mucommander/issues) or contact a project maintainer.  
 
 Language maintainer that will not be committed to review and modify the language translation could be replaced.
 
