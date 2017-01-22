@@ -30,6 +30,6 @@ Other methods that should be marked as synchronized are:
 * setThroughputLimit/getThroughputLimit 
 
 # UI changes
-On the job progress dialog add "in background" button.  
-When a background job is active show a spinning icon to the left of the trash button.  
-Clicking on it shows a table with all background jobs. Clicking on a table row opens a progress dialog for a selected job. 
+~~On the job progress dialog add "in background" button.~~  
+~~When a background job is active show a spinning icon to the left of the trash button.~~  
+~~Clicking on it shows a table with all background jobs. Clicking on a table row opens a progress dialog for a selected job.~~ 
