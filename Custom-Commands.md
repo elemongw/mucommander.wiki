@@ -7,7 +7,7 @@ Custom commands are what muCommander uses to interract with your system. Typical
 
 This page explains the format of the commands.xml customisation file, and how you can use it to configure muCommander to better suit your needs.
 
-If you need help in figuring out where your commands.xml file is located, read this.
+If you need help in figuring out where your commands.xml file is located, read [this](https://github.com/mucommander/mucommander/wiki/Preference-Files).
 
 # Why would I want to mess with this?
 Well, the most common reason to do so is that custom commands will appear in your Open With... contextual menu. While muCommander will use the application associated with a file when opening it, this is not always the desired action: say, for example, that you have a text file that you want to e-mail someone. Opening it the normal way would start your text editor, while creating a custom Mail command could automatically create a new e-mail with that file as an attachment.
