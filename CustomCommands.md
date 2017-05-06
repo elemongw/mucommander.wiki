@@ -18,6 +18,17 @@ Finally, some users are fairly unhappy with the internal file viewer and file ed
 
 # Custom commands format
 Your custom commands file should look something like:
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<commands>
+    <command alias="Safari"  value="open -a Safari $f"/>
+    <command alias="Mail"    value="open -a Mail $f"/>
+    <command alias="Preview" value="open -a Preview $f"/>
+    <command alias="open"    value="open $f"            type="system"/>
+    <command alias="openFM"  value="open -a Finder $f"  type="system" display="Finder"/>
+    <command alias="openURL" value="open $f"            type="system"/>
+</commands>
+```
 
 For people who can read XML, this is fairly simple:
 
@@ -54,6 +65,15 @@ That's the system command to execute when your custom command is called. Just ty
 
 You can use the following keywords:
 
+Keyword	| Replaced with | Example
+--- | --- | ---
+$f  | The full path of the currently selected file. | /tmp/mucommander/readme.txt
+$n  | The name of the currently selected file. | readme.txt
+$p  | The path of the currently selected file's parent. | /tmp/mucommander
+$j  | The path of the directory from which muCommander was started. | /Users/joesmith
+$e  | The extension of the currently selected file (or the empty string if none) | txt
+$b  | The name of the currently selected file, without its extension. | readme
+
 For example:
 
 * open -a Safari $f: opens the currently selected file with Safari.
@@ -71,7 +91,7 @@ For example:
 
 * c:\\Documents\ And\ Settings\\Software.exe $f: opens the currently selected file using a software located in  c:\Documents And Settings\.
 * &quot&;c:\Documents And Setting\Software.exe&quot; $f: same as the above, but using a different escaping strategy.
-____
+
 ### type attribute
 
 This is really meant for muCommander's internal workings, and is better left alone. The one case where you might want to use this is to set it to invisible in order to prevent your command from appearing in the Open With... contextual menu.
@@ -122,9 +142,61 @@ Note that if you do set an edit command, you loose one fairly important feature:
 This section lists default custom commands per system. You can use these as a base for customisation, or to get a deeper understanding at the way muCommander works. Or you might to suggest better default commands, if you dislike the way muCommander behaves on your system.
 
 ### MAC OS X
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<commands>
+    <command alias="open"    type="system" value="open $f"/>
+    <command alias="openURL" type="system" value="open $f"/>
+    <command alias="openFM"  type="system" value="open -a Finder $f" display="Finder"/>
+</commands>
+```
 
-### 
-### 
-### 
-### 
-### 
+### Windows 9x
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<commands>
+    <command alias="open"    type="system" value="start &quot;$f&quot;"/>
+    <command alias="openURL" type="system" value="start &quot;$f&quot;"/>
+    <command alias="openFM"  type="system" value="start &quot;$f&quot;" display="Explorer"/>
+</commands>
+```
+
+### Windows NT
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<commands>
+    <command alias="open"    type="system" value="cmd /c start &quot;&quot; &quot;$f&quot;"/>
+    <command alias="openURL" type="system" value="cmd /c start &quot;&quot; &quot;$f&quot;"/>
+    <command alias="openFM"  type="system" value="cmd /c start &quot;&quot; &quot;$f&quot;" display="Explorer"/>
+    <command alias="openEXE" type="system" value="cmd /c $f"/>
+</commands>
+```
+
+### *nix running on KDE
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<commands>
+    <command alias="open"    type="system" value="kfmclient exec $f"/>
+    <command alias="openURL" type="system" value="kfmclient openURL $f"/>
+    <command alias="openFM"  type="system" value="kfmclient exec $f" display="Konqueror"/>
+</commands>
+```
+
+### *nix running on Gnome
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<commands>
+    <command alias="open"    type="system" value="gnome-open $f"/>
+    <command alias="openURL" type="system" value="gnome-open $f"/>
+    <command alias="openFM"  type="system" value="gnome-open $f" display="Nautilus"/>
+    <command alias="openEXE" type="system" value="$f"/>
+</commands>
+```
+
+### Anything else
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<commands>
+    <command alias="openEXE" type="system" value="$f"/>
+</commands>
+```
