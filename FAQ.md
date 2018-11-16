@@ -54,11 +54,11 @@ Java under OS X doesn't integrate properly with Spaces. Depending on which versi
 
 #### How can I have muCommander use QuickLook?
 
-We'd love to include QuickLook support by default, but the only way we've found of interracting with it at the moment is using the qlmanage command, which exhibits unpleasant behaviour (slow to execute, can't be closed with ESC...).
+Edit `~/Library/Preferences/muCommander/commands.xml` to include the line:
 
-If you know of a way to work around these issues (AppleScript, maybe?), we'd love to hear from it.
+`<command alias="view" value="qlmanage -p $f" type="system"/>`
 
-If you don't mind these shortcommings, you can easily configure muCommander to integrate QuickLook by creating a qlmanage -p $f custom command.
+Previous issues regarding slowness and missing ESC are no longer an issue.
 
 #### How can I copy / move files in the background?
 
@@ -73,6 +73,14 @@ That's a problem we've encountered a few times when running muCommander on Linux
 Open the file ~/.Xdefaults.
 Add the line: *.multiClickTime: 500.
 Run xrdb -merge ~/.Xdefaults.
+
+#### How can I install muCommander in macOS when it warns that the file is corrupt?
+
+Before opening the .dmg, open terminal and run:
+
+`xattr -d com.apple.quarantine ~/Downloads/mucommander-*.dmg`
+
+If you have already opened the .dmg, just use finder to eject/unmount the .dmg, run the xattr command, and open the .dmg again.
 
 #### I'd like to help, what can I do?
 
