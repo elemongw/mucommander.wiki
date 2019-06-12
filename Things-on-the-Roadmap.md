@@ -1,4 +1,5 @@
 * Switch to JavaFX
+  * Start with the file browser?
 * Key bindings as OSGi plugins
 * PDF viewer
 * Search functionality
