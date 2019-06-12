@@ -5,3 +5,6 @@
 * Integrated terminal
 * Google drive integration
 * Dropbox integration
+* Plugins repository
+* RPM/DEB repository
+* Publish, e.g., mucommander-commons-file, into maven-central
