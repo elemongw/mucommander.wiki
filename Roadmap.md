@@ -9,3 +9,5 @@
 * Plugins repository
 * RPM/DEB repository
 * Publish, e.g., mucommander-commons-file, into maven-central
+* Functional tests for supported protocol/formats
+  * For instance, running `LocalStack` within a container and test S3 operations against it
