@@ -12,7 +12,7 @@ If you need help in figuring out where your commands.xml file is located, read [
 # Why would I want to mess with this?
 Well, the most common reason to do so is that custom commands will appear in your Open With... contextual menu. While muCommander will use the application associated with a file when opening it, this is not always the desired action: say, for example, that you have a text file that you want to e-mail someone. Opening it the normal way would start your text editor, while creating a custom Mail command could automatically create a new e-mail with that file as an attachment.
 
-Another reason to tweak your custom commands is that you might not be happy with system defaults. I'm personally using this as a workaround to an odd OS X bug: however often I tell it that XML files should be opened with Emacs, it insists on triggering Dashcode, which annoys me no end. Using custom commands (and custom associations?), I was able to override this frustrating behaviour.
+Another reason to tweak your custom commands is that you might not be happy with system defaults. I'm personally using this as a workaround to an odd OS X bug: however often I tell it that XML files should be opened with Emacs, it insists on triggering Dashcode, which annoys me to no end. Using custom commands (and custom associations?), I was able to override this frustrating behaviour.
 
 Finally, some users are fairly unhappy with the internal file viewer and file editor. Should this be your case, you can modify your commands.xml file to use whatever software you want for file viewing and edition.
 
