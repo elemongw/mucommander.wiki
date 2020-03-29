@@ -62,9 +62,7 @@ Previous issues regarding slowness and missing ESC are no longer an issue.
 
 #### How can I copy / move files in the background?
 
-Unfortunately, you can't yet.
-
-This is our most requested feature and we're well aware that it's a critical one. We have plans for it, and will definitely implement it. It will however require some heavy coding to ensure thread safety (basically, preventing evil things from happening when you have more than one copy going one), and we want to be as sure as possible that it's safe before rolling the feature out.
+In the copy popup, press _Run in background_. If the copy task is already running, press the _Hide_ button in the lower right corner.
 
 #### Nothing happens when I double-click on a file, why?
 
