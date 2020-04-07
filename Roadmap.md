@@ -1,11 +1,21 @@
+This page details a tentative roadmap of future features.
+
+# v0.9.5
+* Search functionality
+* OneDrive support
+* Integrated terminal - for local files
+* Improve packaging
+
+# v0.9.6
+* Improve handling of archive files
+* Google drive integration
+* Dropbox integration
+
+# Backlog
 * Switch to JavaFX
   * Start with the file browser?
 * Key bindings as OSGi plugins
 * PDF viewer
-* Search functionality
-* Integrated terminal
-* Google drive integration
-* Dropbox integration
 * Plugins repository
 * RPM/DEB repository
 * Publish, e.g., mucommander-commons-file, into maven-central
