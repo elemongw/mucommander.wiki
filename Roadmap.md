@@ -5,6 +5,7 @@ This page details a tentative roadmap of future features.
 * OneDrive support
 * Integrated terminal - for local files
 * Improve packaging
+* PDF viewer
 
 # v0.9.6
 * Improve handling of archive files
@@ -15,7 +16,7 @@ This page details a tentative roadmap of future features.
 * Switch to JavaFX
   * Start with the file browser?
 * Key bindings as OSGi plugins
-* PDF viewer
+  * Customize key bindings per operating system
 * Plugins repository
 * RPM/DEB repository
 * Publish, e.g., mucommander-commons-file, into maven-central
