@@ -4,7 +4,7 @@ This page details a tentative roadmap of future features.
 * Search functionality
 * Integrated terminal - for local files
 * Improve packaging
-* PDF viewer
+* ~~PDF viewer~~
 
 # v0.9.6
 * Improve handling of archive files
