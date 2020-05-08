@@ -2,11 +2,11 @@ This page details a tentative roadmap of future features.
 
 # v0.9.5
 * Search functionality
-* Integrated terminal - for local files
 * Improve packaging
 * ~~PDF viewer~~
 
 # v0.9.6
+* Integrated terminal - for local files
 * Improve handling of archive files
 * OneDrive support
 * Google drive integration
