@@ -29,3 +29,5 @@ Where CATEGORY is one of:
 * SystemPolicyNetworkVolumes
 * SystemPolicyRemovableVolumes
 * SystemPolicySysAdminFiles
+
+Note: if you disabled SIP at the beginning of the process you may want to enable it again. This can be achieved by running `csrutil enable` in Recovery Mode.
