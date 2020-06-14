@@ -1,6 +1,6 @@
 This page details a tentative roadmap of future features.
 
-# v0.9.5
+# v0.9.5 - Search Functionality
 * ~~Search functionality~~
 * ~~Improve packaging~~
 * ~~PDF viewer~~
