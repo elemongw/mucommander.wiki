@@ -5,12 +5,15 @@ This page details a tentative roadmap of future features.
 * ~~Improve packaging~~
 * ~~PDF viewer~~
 
-# v0.9.6
+# v0.9.6 - Google Drive
+* Google drive support
+* Search improvements
+
+# v0.9.7
 * Integrated terminal - for local files
 * Improve handling of archive files
 * OneDrive support
-* Google drive integration
-* Dropbox integration
+* Dropbox support
 
 # Backlog
 * Switch to JavaFX
