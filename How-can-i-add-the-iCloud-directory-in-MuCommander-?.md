@@ -5,7 +5,7 @@ Can You help me ? Thank You very much !
 
 Regards, Hlech65730 
 
-The iCloud directory would be located at: `~/Library/Mobile\ Documents/com~apple~CloudDocs/`
+The iCloud directory would be located at: `~/Library/Mobile Documents/com~apple~CloudDocs/`
 
 Regards
 /Pal
