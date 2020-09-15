@@ -14,7 +14,7 @@ You're running muCommander on a known system but with a configuration that we ha
 
 #### Why is the Open with... menu grayed out?
 
-Because you haven't defined any commands for it to use. Please read this article for more information.
+Because you haven't defined any commands for it to use. Please read [this article](https://github.com/mucommander/mucommander/wiki/Custom-Commands) for more information.
 
 #### Why doesn't muCommander use the system right-click menu?
 
