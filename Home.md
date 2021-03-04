@@ -8,7 +8,6 @@ If you're looking to download muCommander, head over to the [main site](http://w
 
 If you're a muCommander user and would like to learn more about it, the following sections are a good start:
 
-* Documentation, to learn more about the way muCommander works.
 * [Frequently Asked Questions](https://github.com/mucommander/mucommander/wiki/FAQ), for a list of common questions.
 * [IRC channel](https://github.com/mucommander/mucommander/wiki/IRC-Channel), another way to get in touch with users and developers.
 * [Issues](https://github.com/mucommander/mucommander/issues), to report an bug or submit a new feature request.
