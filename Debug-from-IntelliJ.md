@@ -2,7 +2,7 @@
 
 - First checkout the repository with IDEA (*VCS* / *Checkout from Version Control* / *Git*)
 - Confirm the creation of a new IDEA project
-- Add a new *Run Configuration* of type *Gradle* like in the first screenshot below - with `DEBUG=1` gradle enables remote debugging (see task `runOsgi` in `build.gradle` for details)
+- Add a new *Run Configuration* of type *Gradle* like in the first screenshot below - with `DEBUG=5005` gradle enables remote debugging on port 5005 (see task `runOsgi` in `build.gradle` for details)
 - Add a new *Run Configuration* of type *Remote* like in the seconds screenshot below
 - Place your breakpoints
 - Back in the Editor, select `mucommander runOsgi` config and click the green *play* button
