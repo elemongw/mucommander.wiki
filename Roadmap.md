@@ -7,10 +7,10 @@ This page details a tentative roadmap of future features.
 # ~~v0.9.7~~
 * Dropbox support
 
-# ~~v0.9.6 - Google Drive~~
+# ~~v0.9.6~~
 * Google drive support
 
-# ~~v0.9.5 - Search Functionality~~
+# ~~v0.9.5~~
 * Search functionality
 * PDF viewer
 
