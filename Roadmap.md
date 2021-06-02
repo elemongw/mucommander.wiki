@@ -2,7 +2,7 @@ This page details a tentative roadmap of future features.
 
 # v0.9.8
 * OneDrive support
-* Integrated terminal - for local files
+* Connect to Android via ADB interface 
 
 # ~~v0.9.7~~
 * Dropbox support
@@ -24,3 +24,4 @@ This page details a tentative roadmap of future features.
 * Functional tests for supported protocol/formats
   * For instance, running `LocalStack` within a container and test S3 operations against it
 * Use install4j
+* Integrated terminal - for local files
