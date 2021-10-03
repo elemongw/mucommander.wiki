@@ -60,6 +60,12 @@ Edit `~/Library/Preferences/muCommander/commands.xml` to include the line:
 
 Previous issues regarding slowness and missing ESC are no longer an issue.
 
+#### How can I add the iCloud directory in muCommander?
+
+The iCloud directory is browsable at `~/Library/Mobile Documents/com~apple~CloudDocs/`
+
+You can add it as a bookmark for quick access.
+
 #### How can I copy / move files in the background?
 
 In the copy popup, press _Run in background_. If the copy task is already running, press the _Hide_ button in the lower right corner.
