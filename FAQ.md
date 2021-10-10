@@ -62,7 +62,7 @@ Previous issues regarding slowness and missing ESC are no longer an issue.
 
 #### How can I add the iCloud directory in muCommander?
 
-The iCloud directory is browsable at `~/Library/Mobile Documents/com~apple~CloudDocs/`
+The iCloud directory is available at `~/Library/Mobile Documents/com~apple~CloudDocs/`
 
 You can add it as a bookmark for quick access.
 
